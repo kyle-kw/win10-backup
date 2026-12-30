@@ -1,0 +1,5 @@
+# Ignore runtime logs and any accidental secret files
+logs/
+*password*.txt
+*.key
+*.log

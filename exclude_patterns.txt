@@ -1,0 +1,99 @@
+# ============================================================
+# Restic Exclude Patterns (Case-Insensitive, UTF-8 without BOM)
+# Lines starting with # are comments.
+# ============================================================
+
+# --- 1. C: & D: Games (~189 GB excluded; saves in Documents/Saved Games/AppData\LocalLow are KEPT) ---
+C:\Users\kw\tools\Wuthering Waves
+C:\Users\kw\tools\stream
+C:\Users\kw\tools\games
+D:\games
+
+# --- 2. D: WSL2 & Large Media (D:\ is currently paused in include_paths.txt; D:\wsl also excluded here) ---
+D:\wsl
+D:\影视
+
+# --- 3. Rebuildable Dev Dependencies, Build Outputs & Package Caches ---
+**/node_modules
+**/.venv
+**/venv
+**/__pycache__
+**/.cache
+**/.pytest_cache
+**/.mypy_cache
+**/.ruff_cache
+**/.import_linter_cache
+**/.npm-cache
+**/.uv-cache
+**/.pnpm-store
+**/.next
+**/.nuxt
+**/.svelte-kit
+**/.turbo
+**/target/debug
+**/target/release
+**/src-tauri/target
+C:\Users\kw\.cache
+C:\Users\kw\.cargo\registry
+C:\Users\kw\.rustup
+C:\Users\kw\go\pkg\mod
+C:\Users\kw\scoop\cache
+C:\Users\kw\AppData\Local\pip
+C:\Users\kw\AppData\Local\pip-audit
+C:\Users\kw\AppData\Local\uv
+C:\Users\kw\AppData\Local\npm-cache
+C:\Users\kw\AppData\Local\pnpm
+C:\Users\kw\AppData\Local\pnpm-cache
+C:\Users\kw\AppData\Local\pnpm-state
+C:\Users\kw\AppData\Local\Yarn
+C:\Users\kw\AppData\Local\ms-playwright
+C:\Users\kw\AppData\Local\go-build
+C:\Users\kw\AppData\Local\electron
+C:\Users\kw\AppData\Local\tauri
+C:\Users\kw\AppData\Local\vpython-root.0
+C:\Users\kw\AppData\Local\main.kts.compiled.cache
+
+# --- 4. Windows / Browser / App Temp, Caches & Self-Protected Binaries ---
+C:\Users\kw\tools\Sysdiag
+C:\Users\kw\Documents\坚果云同步冲突\*.del
+C:\Users\kw\AppData\Local\Temp
+C:\Users\kw\AppData\Local\CrashDumps
+C:\Users\kw\AppData\Local\D3DSCache
+C:\Users\kw\AppData\Local\NVIDIA
+C:\Users\kw\AppData\Local\NVIDIA Corporation
+C:\Users\kw\AppData\Local\Package Cache
+C:\Users\kw\AppData\Local\Packages
+C:\Users\kw\AppData\Local\SquirrelTemp
+C:\Users\kw\AppData\Local\cache
+C:\Users\kw\AppData\Local\ChromeExtensionCache
+C:\Users\kw\AppData\Local\Steam
+C:\Users\kw\AppData\Local\restic
+C:\Users\kw\AppData\Local\rclone
+C:\Users\kw\AppData\Local\Microsoft\Edge
+C:\Users\kw\AppData\Local\Microsoft\Windows\Explorer
+C:\Users\kw\AppData\Local\Microsoft\Windows\INetCache
+C:\Users\kw\AppData\Local\Microsoft\Windows\WebCache
+C:\Users\kw\AppData\Local\Microsoft\WindowsApps
+C:\Users\kw\data\projects\work\agent-platform\.local
+C:\Users\kw\Documents\Codex\2026-09-24\ba\work\model-venv
+C:\Users\kw\AppData\Local\Google\Chrome\User Data\*\Cache*
+C:\Users\kw\AppData\Local\Google\Chrome\User Data\*\Code Cache
+C:\Users\kw\AppData\Local\Google\Chrome\User Data\*\GPUCache
+C:\Users\kw\AppData\Local\Google\Chrome\User Data\*\GrShaderCache
+C:\Users\kw\AppData\Local\Google\Chrome\User Data\*\ShaderCache
+C:\Users\kw\AppData\Local\Google\Chrome\User Data\*\Dawn*Cache
+C:\Users\kw\AppData\Local\Google\Chrome\User Data\*\Service Worker\CacheStorage
+**/Cache
+**/Code Cache
+**/GPUCache
+**/ShaderCache
+C:\Users\kw\NTUSER.DAT*
+C:\Users\kw\AppData\Local\Microsoft\Windows\UsrClass.dat*
+
+# --- 5. OS & Backup Tool Metadata / Temp (escape $ as $$ in Restic exclude files) ---
+$$RECYCLE.BIN
+System Volume Information
+Thumbs.db
+desktop.ini
+*.tmp
+C:\Users\kw\data\projects\py-lab\windows_maintenance\backup\logs
